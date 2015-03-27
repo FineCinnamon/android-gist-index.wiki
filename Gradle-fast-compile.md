@@ -35,3 +35,5 @@
         
     }
 ```
+
+* Extra suggestion: Use at least the version 1.2 RC 4 of Android Studio(canary channel). In this version (and in the RC 3). Google merge the Intellij 14 version that include a huge improvement in the gradle compilation time. **Make this under your responsibility**, it isn't a final version)
