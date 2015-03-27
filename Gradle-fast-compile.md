@@ -1,2 +1,3 @@
-# HowTo - Fast compile with multidex gradle projects
+# How To
+## Fast compile with multidex gradle projects
 
