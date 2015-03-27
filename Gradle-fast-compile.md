@@ -12,6 +12,8 @@
         android:label="@string/app_name"/>
 ```
 
+_Remember, in your yourProject/yourModule/src/debug directory_
+
 
 * Update compileSdkVersion and builToolsVersion to, at least, API 22:
 ```groovy
